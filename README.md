@@ -3,7 +3,8 @@
 A Telegram Mini App for keeping a karting logbook: every session's lap time, tyre pressures and
 chassis setup in one place, so you can see what worked and go back to it.
 
-**Live:** https://project-cg9zj.vercel.app (open it through a Telegram bot to get cloud sync)
+**Open in Telegram:** [@kartingLogbookBot](https://t.me/kartingLogbookBot/kartinglogbook)
+(or in a browser at https://project-cg9zj.vercel.app, without cloud sync)
 
 ## Features
 
